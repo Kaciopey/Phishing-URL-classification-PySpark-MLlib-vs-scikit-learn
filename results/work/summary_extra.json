@@ -1,0 +1,14 @@
+{
+ "nested_totals": {
+  "spark": {
+   "framework": "spark",
+   "cores": 2,
+   "total_seconds": 4288.2
+  },
+  "sklearn": {
+   "framework": "sklearn",
+   "cores": 2,
+   "total_seconds": 200.8
+  }
+ }
+}

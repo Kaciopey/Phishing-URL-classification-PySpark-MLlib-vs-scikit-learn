@@ -1,0 +1,25 @@
+{
+ "raw_rows": 800000,
+ "rows_with_label": 800000,
+ "conflicting_urls_removed": 1,
+ "rows_after_cleaning": 799995,
+ "phishing": 399999,
+ "legitimate": 399996,
+ "unique_hosts": 493406,
+ "mean_len_phishing": 86.2082855207138,
+ "mean_len_legitimate": 46.43076680766808,
+ "outer_folds": 10,
+ "inner_folds": 2,
+ "outer_fold_sizes": [
+  79487,
+  78404,
+  80229,
+  77580,
+  78762,
+  78258,
+  80155,
+  80574,
+  85573,
+  80973
+ ]
+}
